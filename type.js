@@ -62,5 +62,194 @@
 // ["Amina", "Rahim", "Karim", "Salma", "Rafi"]
 // Output:
 // Total student: 5
-const array = ["Amina", "Rahim", "Karim", "Salma", "Rafi"];
-console.log(`Total student: ${array.length}`);
+// const array:string[]=["Amina", "Rahim", "Karim", "Salma", "Rafi"];
+// console.log(`Total student: ${array.length}`)
+//4.Problem Statement:
+// একটি tuple বানাও যেখানে একজন মানুষের নাম আর বয়স থাকবে।
+// Input:
+// ["Amina", 22]
+// Output:
+// Amina is 22 years old.
+// const array:[string,number]=["Amina", 22];
+// console.log(`${array[0]} is ${array[1]} years old.`)
+// //or
+// const array1:[string,number]=["Amina", 22];
+// const[myname,age]=array1
+// console.log(`${myname} is ${age} years old.`)
+//5.Problem Statement:
+// একটি user object বানাও যেখানে name required, কিন্তু email optional।
+// Input:
+// { name: "Amina" }
+// Output:
+// Name: Amina, Email: Not provided
+// const user: { name: string; email?: string } = {name: "Amina"};
+// console.log(`Name: ${user.name}, Email: ${user.email ?? "Not provided"}`);
+//6.Problem Statement:
+// একটি function লেখো যা একটি number নিয়ে check করবে সেটা even কি না।
+// Input:
+// isEven(8)
+// Output:
+// true
+//  function isEven(num:number):boolean{
+//     if(num % 2==0){
+//         return true
+//     }
+//     return false
+//  }
+// console.log(isEven(8));
+//7.Problem Statement:
+// একটি function বানাও যা যেকোনো সংখ্যক number নিয়ে তাদের sum করবে।
+// Input:
+// sumAll(1, 2, 3, 4)
+// Output:
+// 10
+// function sumAll(...nums:number[]):number{
+//      let total=0;
+//      for(let i=0;i<nums.length;i++){
+//         total=total+nums[i]
+//      }
+//        return total;
+// }
+// console.log(sumAll(1, 2, 3, 4))
+//8.Problem Statement:
+// দুইটি array merge করো spread operator ব্যবহার করে।
+// Input:
+// [1, 2, 3]
+// [4, 5, 6]
+// Output:
+// [1, 2, 3, 4, 5, 6]
+// let array1:number[]=[1, 2, 3]
+// let array2:number[]=[4, 5, 6]
+// console.log([...array1,...array2])
+//9.Problem Statement:
+// একটি number positive না negative তা ternary operator দিয়ে বের করো।
+// Input:
+// num = 5
+// Output:
+// Positive
+// const num:number = 5;
+// console.log(num>0?"Positive":"negative")
+//10.Problem Statement:
+// একটি variable undefined হলে default value print করো।
+// Input:
+// username = undefined
+// Output:
+// Guest
+// let username: string | undefined = undefined;
+// console.log(username ?? "Guest");
+//11.Problem Statement:
+// একটি unknown type variable declare করো এবং পরে type check করে string হলে print করো।
+// Input:
+// "Hello"
+// Output:
+// let value: unknown = "Hello";
+// if (typeof value === "string") {
+//   console.log(value);
+// }
+//12.Problem Statement:
+// একটি TypeScript program বানাও যেখানে একজন user-এর নাম, বয়স, email, skills, আর active status থাকবে। এরপর সব তথ্য print করবে।
+// Input:
+// {
+//   name: "Amina",
+//   age: 22,
+//   email: "amina@email.com",
+//   skills: ["HTML", "CSS", "TypeScript"],
+//   active: true
+// }
+// Output:
+// Name: Amina
+// Age: 22
+// Email: amina@email.com
+// Skills: HTML, CSS, TypeScript
+// Active: true
+// const student:{name:string,age:number,email:string,skills:string[],active:boolean} ={
+//   name: "Amina",
+//   age: 22,
+//   email: "amina@email.com",
+//   skills: ["HTML", "CSS", "TypeScript"],
+//   active: true
+// }
+// console.log(`Name: ${student.name}`);
+// console.log(`Age: ${student.age}`);
+// console.log(`Email: ${student.email}`);
+// console.log(`Skills: ${student.skills.join(", ")}`);
+// console.log(`Active: ${student.active}`);
+//************************************ */
+//Extra Challenge Ideas
+//******************************************* */
+//****************************************************************** */
+//Module 22: Practice Problems//
+//********************************************************************** */
+// Problem 1
+// Problem statement: Declare a variable of type unknown holding a string. Use it to assert it as a string and get its length. Repeat using angle-bracket syntax <string>.
+// Input: let val: unknown = "Hello TypeScript";
+// Output: 16 (length), printed twice — once via as string, once via <string>.
+// let val: unknown = "Hello TypeScript";
+// let value= val as string;
+// console.log(value.length)
+// console.log((<string>val).length)
+//********************************************* */
+//Problem 2
+// Problem statement: Declare a string | number union variable. Cast it safely to number and add 10. Then write a double assertion (as unknown as) example and comment why it's risky.
+// Input: let value: string | number = "100";
+// Output: 110 (safe cast result); commented risky example, no runtime output required.
+//  let value: string | number = "100";
+//  let total:number=Number(value)+10;
+//  console.log(total)
+//**************************************************** */
+//Problem 3
+// Problem statement: Create a Product interface with title: string, price: number, inStock?: boolean. Create two product objects — one with inStock, one without. Write a function that logs a product's price.
+// Input: { title: "Laptop", price: 55000 } and { title: "Mouse", price: 500, inStock: true }
+// Output: 55000 and 500 printed by the function.
+// interface Product{
+//      title: string,
+//       price: number,
+//        inStock?: boolean;
+// }
+// function product(pro:Product):void{
+//   console.log(pro.price)
+// }
+// product({ title: "Laptop", price: 55000 })
+// product({ title: "Mouse", price: 500, inStock: true })
+//8*************************************************************
+// Problem 4
+// Problem statement: Create a type alias PaymentMethod = "cash" | "card" | "mobile". Comment why interface can't express this. Create an Order interface using PaymentMethod.
+// Input: let method: PaymentMethod = "card";
+//Output: Order object like { id: 1, method: "card" }, type-checked successfully.
+// type PaymentMethod = "cash" | "card" | "mobile";
+// interface Oder{
+//     id:number,
+//     method:PaymentMethod;
+// }
+// let method: PaymentMethod = "card";
+// const oder:Oder={
+//     id:1,
+//     method:method
+// }
+// console.log(oder)
+//************************************************** */
+// Problem 5
+// Problem statement: Write a generic function getLastElement<T> that returns the last element of an array. Test with number[] and string[].
+// Input: [10, 20, 30] and ["a", "b", "c"]
+// Output: 30 and "c"
+// function getLastElement<T>(a:T[]):T{
+//   return a[a.length-1]
+// }
+// console.log(getLastElement([10, 20, 30]))
+// console.log(getLastElement(["a", "b", "c"]))
+//Problem 6
+// Problem statement: Create a generic interface Container<T> with item: T. Create one Container<number> and one Container<string>.
+// Input: { item: 100 }, { item: "Books" }
+// Output: Container<number> = { item: 100 }, Container<string> = { item: "Books" }
+//  interface container<T>{
+//     item:T;
+//  }
+//  const outputstring:container<string>={
+//     item:"Books"
+//  }
+//   const outputnumber:container<number>={
+//     item:100
+//  }
+//  console.log(outputnumber)
+//  console.log(outputstring)
+//7.
