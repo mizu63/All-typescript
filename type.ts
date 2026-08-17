@@ -300,7 +300,7 @@
 // }
 // console.log(getLastElement([10, 20, 30]))
 // console.log(getLastElement(["a", "b", "c"]))
-
+//ppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppppp
 
 //Problem 6
 // Problem statement: Create a generic interface Container<T> with item: T. Create one Container<number> and one Container<string>.
@@ -320,5 +320,111 @@
 
 //  console.log(outputnumber)
 //  console.log(outputstring)
+//%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+//Problem 7
+// Problem statement: Create HasId interface (id: number). Write findById<T extends HasId> that searches an array for a matching id. Write a call that violates the constraint and comment on the error.
+// Input: [{ id: 1, name: "A" }, { id: 2, name: "B" }], search id: 2
+// Output: { id: 2, name: "B" }; commented line shows constraint-violation error (e.g. passing an object without id).
 
-//7.
+// interface HasId{
+//     id  :number
+// }
+
+// function findById<T extends HasId>(array:T[],id  :number){
+   
+//     return array.find(a=>a.id==id)
+  
+// }
+//  console.log(findById([{ id: 1, name: "A" }, { id: 2, name: "B" },{ name: "B" }],2))
+//((((((((((((((((((((((((((((((((((((((((((((()))))))))))))))))))))))))))))))))))))))))))))
+//Problem 8
+// Problem statement: Create a string enum OrderStatus: Placed, Shipped, Delivered, Cancelled. Write a function that prints a readable message for a given status.
+// Input: OrderStatus.Shipped
+// Output: "Current status: SHIPPED" (or equivalent readable message)
+
+// enum OrderStatus {
+//   Placed = "PLACED",
+//   Shipped = "SHIPPED",
+//   Delivered = "DELIVERED",
+//   Cancelled = "CANCELLED"
+// }
+
+// function showStatus(status:OrderStatus){
+//    console.log(status)
+// }
+// showStatus(OrderStatus.Shipped)
+//888888888888888888888888888888888888888888888888888888888888888888888888
+//Problem 9
+// Problem statement: Create an appConfig object (theme, version), lock it with as const. Try mutating a property and comment on the resulting error. Derive a union type from an array using typeof + as const.
+// Input: const appConfig = { theme: "dark", version: 2 } as const;
+// Output: commented error on mutation attempt (Cannot assign to 'theme' because it is a read-only property); derived union type example (e.g. "red" | "green" | "blue").
+
+
+// const appConfig = {
+//   theme: "dark",
+//   version: 2
+// } as const;
+
+// const colors = ["red", "green", "blue"] as const;
+
+// type Color = typeof colors[number];
+// // type Color="red" |"green"|"blue";
+
+// const myColor: Color = "red";
+
+// console.log(appConfig);
+// console.log(myColor);
+
+/////////////////////////////////////////////////////////////////////
+
+// Problem 10
+// Problem statement: Create Employee interface (name, id, salary, department). Write updateEmployee using Partial<Employee>. Build two new types with Pick<Employee, "name" | "id"> and Omit<Employee, "salary">.
+// Input: updateEmployee({ name: "Rafi" })
+// Output: logs { name: "Rafi" }; Pick type = { name, id }; Omit type = { name, id, department }
+
+
+// interface Employee{
+//     name:string,
+//     id:number,
+//     salary:number,
+//     department:string
+// }
+
+// function updateEmployee(employee:Partial<Employee>){
+//    console.log(employee)
+// }
+
+// updateEmployee({ name: "Rafi" })
+// //********** */
+
+// type EmployeeBasic=Pick<Employee, "name" | "id">  // jai 2 ta chai nijar issa moto nite pari interface thaka 
+
+
+// const employee1: EmployeeBasic = {
+//   name: "Rafi",
+//   id: 101
+// };
+
+// type EmployeeWithoutSalary = Omit<Employee, "salary">;// ai khane bad dibo salary ta tai ai khane emit babohar kora hoiya sa ja kono jinis bad pari 
+// const employee2: EmployeeWithoutSalary = {
+//   name: "Rafi",
+//   id: 101,
+//   department: "IT"
+// };
+
+// console.log(employee1);
+// console.log(employee2);
+
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+                                         //OOP -->OBJECT ORIENTED PROGAMMING
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+//  const creatpropaty = (name:string, age:number, email:string)=>{
+//       let obj={name,age,email}
+//       return obj
+//   }
+
+//   let mizu=creatpropaty("mizu", 34, "email");
+//   console.log(mizu)
+
+////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
