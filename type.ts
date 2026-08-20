@@ -428,3 +428,71 @@
 //   console.log(mizu)
 
 ////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+
+
+                                     //TYPESCRIPT PROBLAM SOVLING 
+
+
+//************************************************************************************************************* */
+
+//Problem 1 — Gaming Age Rating Checker
+
+// function getAgeRatingAccess(age: number):string {
+ 
+//       if(age <7){
+//         return "E (Everyone)"
+//       }
+//       else if(age >=7 && age <=12){
+//         return "E10+ (Everyone 10+)"
+//       }
+//         else if(age >=13 && age <=16){
+//         return "T (Teen)"
+//       }
+//       else{
+//         return "M (Mature)"
+//       }
+ 
+// }
+//  let a=getAgeRatingAccess(5);
+// console.log(a)
+ 
+// let b =getAgeRatingAccess(10);
+// console.log(b)
+ 
+// let c=getAgeRatingAccess(15);
+// console.log(c)
+// let d=getAgeRatingAccess(20);
+// console.log(d)
+
+
+//Problem 2 — Smart Home WiFi Signal Statusv
+
+function getSignalStatus(strength: number){
+ 
+ if( strength >=0 && strength <=20){
+        return "Weak"
+      }
+      else if(strength >=21 && strength <=50){
+        return "Fair"
+      }
+        else if(strength >=51 && strength <=80){
+        return "Good"
+      }
+      else{
+        return "Excellent"
+      }
+ 
+}
+let a=getSignalStatus(10);
+// "Weak"
+  console.log(a)
+let b=getSignalStatus(35);
+// "Fair"
+ console.log(b)
+let c=getSignalStatus(65);
+// "Good"
+ console.log(c)
+let d=getSignalStatus(95);
+// "Excellent"
+console.log(d)
