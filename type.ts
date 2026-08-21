@@ -468,31 +468,175 @@
 
 //Problem 2 — Smart Home WiFi Signal Statusv
 
-function getSignalStatus(strength: number){
+// function getSignalStatus(strength: number){
  
- if( strength >=0 && strength <=20){
-        return "Weak"
-      }
-      else if(strength >=21 && strength <=50){
-        return "Fair"
-      }
-        else if(strength >=51 && strength <=80){
-        return "Good"
-      }
-      else{
-        return "Excellent"
-      }
+//  if( strength >=0 && strength <=20){
+//         return "Weak"
+//       }
+//       else if(strength >=21 && strength <=50){
+//         return "Fair"
+//       }
+//         else if(strength >=51 && strength <=80){
+//         return "Good"
+//       }
+//       else{
+//         return "Excellent"
+//       }
  
-}
-let a=getSignalStatus(10);
-// "Weak"
-  console.log(a)
-let b=getSignalStatus(35);
-// "Fair"
- console.log(b)
-let c=getSignalStatus(65);
-// "Good"
- console.log(c)
-let d=getSignalStatus(95);
-// "Excellent"
-console.log(d)
+// }
+// let a=getSignalStatus(10);
+// // "Weak"
+//   console.log(a)
+// let b=getSignalStatus(35);
+// // "Fair"
+//  console.log(b)
+// let c=getSignalStatus(65);
+// // "Good"
+//  console.log(c)
+// let d=getSignalStatus(95);
+// // "Excellent"
+// console.log(d)
+
+
+//Problem 3 — Esports Player Profile Card
+
+// type Player={
+//     username:string
+//     level:number
+//     region:string
+  
+// }
+
+// function formatPlayerCard(player: Player): string {
+ 
+//     return `${player.username} is a Level ${player.level} player from ${player.region}.`
+ 
+// }
+
+//  let output=formatPlayerCard({
+//     username: "ShadowByte",
+//     level: 42,
+//     region: "Asia"
+// });
+// console.log(output)
+ 
+// // Expected output:
+// // "ShadowByte is a Level 42 player from Asia."
+
+//Problem 4 — Music App Listening Time Tracker
+  
+//  interface Track{
+//    title: string;
+//     minutes: number;
+
+//  }
+// function calculateTotalListeningTime(tracks: Track[]): number {
+ 
+//     let totalminutes=tracks.reduce((sum,item)=>sum+item.minutes,0)
+//    return totalminutes
+// }
+// const tracks = [
+//     { title: "Blinding Lights", minutes: 3 },
+//     { title: "Levitating", minutes: 4 },
+//     { title: "Peaches", minutes: 3 }
+// ];
+ 
+// console.log(calculateTotalListeningTime(tracks))
+// // 10
+ 
+// // another example:
+// const tracks2 = [
+//     { title: "Flowers", minutes: 3 },
+//     { title: "Anti-Hero", minutes: 4 }
+// ];
+ 
+// console.log(calculateTotalListeningTime(tracks2)
+// )
+// // 7
+
+
+//Problem 5 — Esports Tournament Player Stats
+ 
+// interface Player{
+//   name:string
+//   scores:number[]
+//  }
+ 
+// function getPlayerStats(player: Player): { name: string; average: number; rank: string } {
+ 
+//          let total:number=player.scores.reduce((sum,item)=>sum+item,0)
+//          let average:number=total /player.scores.length
+
+//          let rank = average >= 80 ? "MVP" : "Rookie";
+
+//          return{
+//              name:player.name,
+//              average:average,
+//              rank:rank
+//          }
+// }
+
+
+// let item=getPlayerStats({
+//     name: "Nova",
+//     scores: [90, 85, 95, 80]
+// })
+//  console.log(item)
+// // Expected output:
+// // { name: "Nova", average: 87.5, rank: "MVP" }
+ 
+// // another example:
+// let item1=getPlayerStats({
+//     name: "Zex",
+//     scores: [60, 55, 70, 50]
+// });
+//   console.log(item1)
+// Expected output:
+// { name: "Zex", average: 58.75, rank: "Rookie" }
+
+//Problem 6 — Music App Feature Access
+
+// type Tier = "free" | "pro" | "premium";
+
+// function canAccessOfflineMode(tier: Tier): boolean {
+//   if (tier === "pro" || tier === "premium") {
+//     return true;
+//   }
+
+//   return false;
+// }
+
+// console.log(canAccessOfflineMode("free"));    // false
+// console.log(canAccessOfflineMode("pro"));     // true
+// console.log(canAccessOfflineMode("premium")); // true
+
+
+//Problem 7 — Food Delivery Menu Filter
+// interface MenuItem{
+//   name:string
+//   price:number
+//   tag:string
+// }
+// function findMenuItemsByTag(menu: MenuItem[], tag: string): MenuItem[] {
+ 
+//      let output=menu.filter((menu: MenuItem)=>menu.tag===tag)
+//     return output
+// }
+
+// const menu = [
+//     { name: "Veggie Bowl", price: 350, tag: "vegan" },
+//     { name: "Tofu Wrap", price: 300, tag: "vegan" },
+//     { name: "Chicken Wings", price: 450, tag: "spicy" },
+//     { name: "Beef Burger", price: 500, tag: "spicy" }
+// ];
+ 
+// console.log(findMenuItemsByTag(menu, "vegan"))
+// // returns the Veggie Bowl and Tofu Wrap objects
+ 
+// console.log(findMenuItemsByTag(menu, "gluten-free"))
+// // returns an empty array
+
+
+//Problem 8 — Notification Center Renderer
+
+
