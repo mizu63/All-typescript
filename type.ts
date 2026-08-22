@@ -730,3 +730,107 @@
 
 // console.log(calculateRentalFee("moped", 20));
 // // 125
+
+
+//assientment 04
+
+//Problem 1 — Battery Level Status
+
+
+
+function getBatteryStatus(percentage:number):string {
+    if(percentage >=0 && percentage<=20){
+        return "Low"
+    }
+    else if(percentage >=21 && percentage<=50){
+        return "Medium"
+    }
+    else if(percentage >=51 && percentage<=90){
+        return "High"
+    }
+     return "Full"
+}
+
+
+
+// console.log(getBatteryStatus(10))
+// console.log(getBatteryStatus(35))
+// console.log(getBatteryStatus(75))
+// console.log(getBatteryStatus(100))
+
+
+//Problem 2 — Table Booking Confirmation
+
+
+
+interface Booking{
+    name:string
+    guests:number
+    time:string
+}
+function formatBookingConfirmation(booking:Booking): string {
+     return`${booking.name}'s table for ${booking.guests} guests is confirmed at ${booking.time}.`
+}
+
+
+
+
+// console.log(formatBookingConfirmation({ name: "Aisha", guests: 4, time: "7:00 PM" }))
+// console.log(formatBookingConfirmation({ name: "Rahim", guests: 2, time: "8:30 PM" }))
+
+
+//Problem 3 — Weekly Expense Tracker
+
+function calculateWeeklyTotal(expenses:number[]):number{
+    return expenses.reduce((sum, item) => sum + item, 0)
+}
+
+
+
+// console.log(calculateWeeklyTotal([200, 450, 100]))
+// console.log(calculateWeeklyTotal([1000, 250]))
+// console.log(calculateWeeklyTotal([]))
+
+
+//Problem 4 — Traffic Light Action
+
+
+type Light = "red" | "yellow" |"green";
+function getTrafficAction(light:Light):string {
+    if(light === "red"){
+
+        return "Stop"
+    }
+    else if(light === "yellow" ){
+
+        return "Slow Down"
+    }
+    else{
+
+        return "Go"
+    }
+}
+
+
+// console.log(getTrafficAction("red"))
+// console.log(getTrafficAction("yellow"))
+// console.log(getTrafficAction("green"))
+
+//Problem 5 — Quiz Score Summary
+
+function getQuizSummary(scores:number[]):{total:number; average:number}{
+
+    const total = scores.reduce((sum, item)=> sum + item, 0);
+    const average =scores.length=== 0 ? 0: total / scores.length;
+    return{
+        total,
+        average
+    }
+}
+
+
+
+
+// console.log(getQuizSummary([8, 9, 7, 10]));
+// console.log(getQuizSummary([5, 5]));
+// console.log(getQuizSummary([]));
