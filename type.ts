@@ -638,5 +638,95 @@
 
 
 //Problem 8 — Notification Center Renderer
+// type LikeNotification={
+//      type: "like",
+//     fromUser: string
+
+// }
+
+// type SystemNotification={
+  
+//     type: "system",
+//     message:string
+//     actionUrl?:string
 
 
+// }
+
+// function renderNotification(notification: LikeNotification | SystemNotification): string {
+ 
+//    if(notification.type ==="like"){
+//     return`${notification.fromUser} liked your post`
+//    }
+//     if (notification.actionUrl) {
+//     return `System: ${notification.message} (Tap to view)`;
+//   }
+
+//   return `System: ${notification.message}`;
+// }
+
+
+// console.log(renderNotification({ type: "like", fromUser: "Aisha" }))
+// console.log(renderNotification({ type: "system", message: "Maintenance complete." }))
+// console.log(renderNotification({ type: "system", message: "Your subscription is expiring soon.", actionUrl: "/billing" }))
+// type UploadAction={
+//     type: "upload",
+//     sizeMB: number
+// }
+
+// type DeleteAction={
+//     type: "delete",
+//     sizeMB: number
+// }
+
+
+
+
+// function updateStorageUsage(currentUsageMB: number, action: UploadAction | DeleteAction): number {
+//   if(action.type==="upload"){
+//     return currentUsageMB+action.sizeMB
+//   }
+//   let result =currentUsageMB-action.sizeMB
+  
+//   if(result < 0){
+//     return 0
+//   }
+//   return result
+ 
+// }
+
+// console.log(updateStorageUsage(2000, { type: "upload", sizeMB: 500 }))
+// // 2500
+ 
+// console.log(updateStorageUsage(2000, { type: "delete", sizeMB: 800 }))
+// // 1200
+//  console.log(updateStorageUsage(300, { type: "delete", sizeMB: 1000 }))
+// // usage floor at zero:
+
+
+//Problem 10 — EV Scooter Rental Fee Calculator
+// type VehicleType = "scooter" | "ebike" | "moped";
+
+// function calculateRentalFee(
+//   vehicle: VehicleType,
+//   minutes: number
+// ): number {
+//   if (vehicle === "scooter") {
+//     return 10 + minutes * 2;
+//   }
+
+//   if (vehicle === "ebike") {
+//     return 15 + minutes * 3;
+//   }
+
+//   return 25 + minutes * 5;
+// }
+
+// console.log(calculateRentalFee("scooter", 20));
+// // 50
+
+// console.log(calculateRentalFee("ebike", 20));
+// // 75
+
+// console.log(calculateRentalFee("moped", 20));
+// // 125

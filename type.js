@@ -2,17 +2,15 @@
 //1.modiul class888888888888888888888888888888888888888888888888888888888888888//
 // const fullname:string="mizu";
 // console.log(fullname)
-function findMenuItemsByTag(menu, tag) {
-    let output = menu.filter((menu) => menu.tag === tag);
-    return output;
+function renderNotification(notification) {
+    if (notification.type === "like") {
+        return `${notification.fromUser} liked your post`;
+    }
+    if (notification.actionUrl) {
+        return `System: ${notification.message} (Tap to view)`;
+    }
+    return `System: ${notification.message}`;
 }
-const menu = [
-    { name: "Veggie Bowl", price: 350, tag: "vegan" },
-    { name: "Tofu Wrap", price: 300, tag: "vegan" },
-    { name: "Chicken Wings", price: 450, tag: "spicy" },
-    { name: "Beef Burger", price: 500, tag: "spicy" }
-];
-console.log(findMenuItemsByTag(menu, "vegan"));
-// returns the Veggie Bowl and Tofu Wrap objects
-console.log(findMenuItemsByTag(menu, "gluten-free"));
-// returns an empty array
+console.log(renderNotification({ type: "like", fromUser: "Aisha" }));
+console.log(renderNotification({ type: "system", message: "Maintenance complete." }));
+console.log(renderNotification({ type: "system", message: "Your subscription is expiring soon.", actionUrl: "/billing" }));
