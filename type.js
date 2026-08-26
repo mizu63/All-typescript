@@ -566,10 +566,7 @@ function getBatteryStatus(percentage) {
     else if (percentage >= 51 && percentage <= 90) {
         return "High";
     }
-    else if (percentage >= 91 && percentage <= 100) {
-        return "Full";
-    }
-    return "";
+    return "Full";
 }
 function formatBookingConfirmation(booking) {
     return `${booking.name}'s table for ${booking.guests} guests is confirmed at ${booking.time}.`;
@@ -591,6 +588,57 @@ function getTrafficAction(light) {
         return "Go";
     }
 }
-console.log(getTrafficAction("red"));
-console.log(getTrafficAction("yellow"));
-console.log(getTrafficAction("green"));
+// console.log(getTrafficAction("red"))
+// console.log(getTrafficAction("yellow"))
+// console.log(getTrafficAction("green"))
+//Problem 5 — Quiz Score Summary
+// function getQuizSummary(scores:number[]):{total:number; average:number}{
+//     const total = scores.reduce((sum, item)=> sum + item, 0);
+//     const average =scores.length=== 0 ? 0: total / scores.length;
+//     return{
+//         total,
+//         average
+//     }
+// }
+// console.log(getQuizSummary([8, 9, 7, 10]));
+// console.log(getQuizSummary([5, 5]));
+// console.log(getQuizSummary([]));
+//.......PRICTIES........//
+// function getEvenNumbers(array:number[]):[number[],number[]]{
+//         let newarray=[]
+//         let ubdate=[]
+//         for(let i=0;i<array.length;i++){
+//            if(array[i] %2==0){
+//              newarray.push(array[i])
+//            }
+//            else{
+//             ubdate.push(array[i])
+//            }
+//         }
+//      return[ newarray, ubdate]
+// }
+// console.log(getEvenNumbers([1, 2, 3, 4, 5, 6]))
+// function findMaximum(array:number[]):number{
+//        if (array.length === 0) {
+//         return 0;
+//     }
+//     let maxnumber=0
+//    for(let i=0;i<array.length;i++){
+//     if(array[i]>maxnumber){
+//         maxnumber=array[i]
+//     }
+//    }
+//    return maxnumber
+//     }
+// console.log(findMaximum([10, 25, 7, 40, 15]))
+// console.log(findMaximum([]))
+// function countPositive(array:number[]):number{
+//       let count=0
+//       for(let i=0;i<array.length;i++){
+//         if(array[i] > 0){
+//           count ++
+//         }
+// }
+// return count
+// }
+// console.log(countPositive([-2, 5, 7, -1, 0, 10]))
